@@ -5,7 +5,7 @@ from pathlib import Path
 
 BASE = Path(".")
 DATA = BASE / "data.json"
-URL = "http://ec2-13-61-152-9.eu-north-1.compute.amazonaws.com:5002/predict"
+URL = "http://ec2-13-53-51-251.eu-north-1.compute.amazonaws.com:5002/predict"
 
 if not DATA.exists():
     raise FileNotFoundError("Missing data.json")
