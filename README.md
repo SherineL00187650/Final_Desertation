@@ -2,15 +2,15 @@ commands to setup the ec2
 -------------------------
 
 We are cloning the repo, setting it as a service in ubuntu so that even if the instance is restarted, the API automatically runs
-    1  git clone https://github.com/adarshvs6665/sherine-prediction-server.git
-    2  sudo yum install -y git
-    4  ls
-    5  cd sherine-prediction-server/
-    6  ls
-    7  sudo yum install -y python3-pip
-    8  pip3 install -r requirements.txt 
-    9  sudo nano /etc/systemd/system/sherine.service
-    10 paste this code
+    -  git clone https://github.com/adarshvs6665/sherine-prediction-server.git
+    -  sudo yum install -y git
+    -  ls
+    -  cd sherine-prediction-server/
+    -  ls
+    -  sudo yum install -y python3-pip
+    -  pip3 install -r requirements.txt 
+    -  sudo nano /etc/systemd/system/sherine.service
+    -  paste this code
 
             [Unit]
             Description=Prediction Flask API
@@ -25,6 +25,6 @@ We are cloning the repo, setting it as a service in ubuntu so that even if the i
             [Install]
             WantedBy=multi-user.target
 
-    11 sudo systemctl daemon-reload
-    12 sudo systemctl enable sherine
-    13 sudo systemctl start sherine
+    -  sudo systemctl daemon-reload
+    -  sudo systemctl enable sherine
+    -  sudo systemctl start sherine
