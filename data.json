@@ -1,0 +1,11 @@
+{
+  "network_packet_size": 599,
+  "protocol_type": "TCP",
+  "login_attempts": 4,
+  "session_duration": 492.9832634426563,
+  "encryption_used": "DES",
+  "ip_reputation_score": 0.606818080396889,
+  "failed_logins": 1,
+  "browser_type": "Edge",
+  "unusual_time_access": 0
+}
